@@ -86,7 +86,7 @@
 
 <h1 align="center">BIOGRAPHY</h1>
 
-Mehraz Morshed is a passionate WordPress enthusiast from Bangladesh. He started his journey with WordPress in 2010 when he first learned about the CMS. What began as curiosity slowly became an important part of his professional life.
+Mehraz Morshed is a passionate WordPress enthusiast from Bangladesh. He began his WordPress journey in 2010, when he first learned about the CMS. What began as curiosity slowly became an important part of his professional life.
 
 Mehraz started blogging with WordPress in 2013. Since then, he has explored many areas of the WordPress ecosystem, including development, technical support, quality assurance and testing, product management, networking, community building, and open-source contributions.
 
