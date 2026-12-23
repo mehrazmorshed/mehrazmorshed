@@ -71,16 +71,21 @@
 
 ---
 
-### Open Source Contributions:
+<h1 align="center">Open Source Contributions</h1>
+
+### WordPress Core:
 
 - 2026 → <a href="https://wordpress.org/news/2026/12/vince/#:~:text=Mehraz%20Morshed">WordPress 7.2 “Vince”</a>
 - 2026 → <a href="https://wordpress.org/news/2026/08/mary-lou/#:~:text=Mehraz%20Morshed">WordPress 7.1 “Mary Lou”</a>
-- 2026 → <a href="https://github.com/GlotPress/GlotPress/releases/tag/4.1.0/#:~:text=@mehrazmorshed">GlotPress 4.1.0</a>
 - 2026 → <a href="https://wordpress.org/news/2026/05/armstrong/#:~:text=Mehraz%20Morshed">WordPress 7.0 “Armstrong”</a>
+- 2026 → <a href="https://wordpress.org/news/2026/02/wordpress-6-9-1-maintenance-release/#:~:text=Mehraz%20Morshed">WordPress 6.9.1 Maintenance Release</a>
+
+### WordPress Plugins:
+
+- 2026 → <a href="https://github.com/GlotPress/GlotPress/releases/tag/4.1.0/#:~:text=@mehrazmorshed">GlotPress 4.1.0</a>
 - 2026 → <a href="https://make.wordpress.org/core/2026/04/22/whats-new-in-gutenberg-23-0-22-april/#contributors#:~:text=mehrazmorshed">Gutenberg 23.0</a>
 - 2026 → <a href="https://x.com/heyamberhinds/status/2029297858361393499/">Accessibility Checker 1.38.0</a>
 - 2026 → <a href="https://make.wordpress.org/ai/2026/01/21/whats-new-in-ai-experiments-0-2-0-20-jan-2026/#:~:text=mehrazmorshed">AI Experiments 0.2.0</a>
-- 2026 → <a href="https://wordpress.org/news/2026/02/wordpress-6-9-1-maintenance-release/#:~:text=Mehraz%20Morshed">WordPress 6.9.1 Maintenance Release</a>
 - 2025 → <a href="https://wordpress.org/plugins/ads-txt/#developers">Ads.txt Manager 1.4.6</a>
 - 2023 → <a href="https://buddypress.org/2023/12/buddypress-12-0-0-nonno/#:~:text=mehrazmorshed">BuddyPress 12.0.0 “Nonno”</a>
 
