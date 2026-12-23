@@ -38,7 +38,7 @@
 ### WordPress Plugins:
 - MM Title Manager (9000+ Active Installs) >> https://wordpress.org/plugins/hide-titles/
 - Turn Off Comments (700+ Active Installs) >> https://wordpress.org/plugins/turn-off-comments/
-- MM Admin Bar (100+ Active Installs) >> https://wordpress.org/plugins/hide-admin-navbar/
+- MM Admin Bar (70+ Active Installs) >> https://wordpress.org/plugins/hide-admin-navbar/
 
 ### WordPress Themes:
 - BlogBD (100+ Active Installs) >> https://wordpress.org/themes/blogbd/
