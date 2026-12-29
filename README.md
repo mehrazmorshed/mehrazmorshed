@@ -75,10 +75,10 @@
 
 ### WordPress Core:
 
-- 2026 → <a href="https://wordpress.org/news/2026/12/vince/#:~:text=Mehraz%20Morshed">WordPress 7.2 “Vince”</a>
-- 2026 → <a href="https://wordpress.org/news/2026/08/mary-lou/#:~:text=Mehraz%20Morshed">WordPress 7.1 “Mary Lou”</a>
-- 2026 → <a href="https://wordpress.org/news/2026/05/armstrong/#:~:text=Mehraz%20Morshed">WordPress 7.0 “Armstrong”</a>
-- 2026 → <a href="https://wordpress.org/news/2026/02/wordpress-6-9-1-maintenance-release/#:~:text=Mehraz%20Morshed">WordPress 6.9.1 Maintenance Release</a>
+- <a href="https://wordpress.org/news/2026/12/vince/#:~:text=Mehraz%20Morshed">WordPress 7.2 “Vince”</a>
+- <a href="https://wordpress.org/news/2026/08/mary-lou/#:~:text=Mehraz%20Morshed">WordPress 7.1 “Mary Lou”</a>
+- <a href="https://wordpress.org/news/2026/05/armstrong/#:~:text=Mehraz%20Morshed">WordPress 7.0 “Armstrong”</a>
+- <a href="https://wordpress.org/news/2026/02/wordpress-6-9-1-maintenance-release/#:~:text=Mehraz%20Morshed">WordPress 6.9.1 Maintenance Release</a>
 
 ### WordPress Plugins:
 
