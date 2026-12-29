@@ -82,11 +82,12 @@
 
 ### WordPress Plugins:
 
-- 2026 → <a href="https://github.com/GlotPress/GlotPress/releases/tag/4.1.0/#:~:text=@mehrazmorshed">GlotPress 4.1.0</a>
-- 2026 → <a href="https://make.wordpress.org/core/2026/04/22/whats-new-in-gutenberg-23-0-22-april/#contributors#:~:text=mehrazmorshed">Gutenberg 23.0</a>
-- 2026 → <a href="https://x.com/heyamberhinds/status/2029297858361393499/">Accessibility Checker 1.38.0</a>
-- 2026 → <a href="https://make.wordpress.org/ai/2026/01/21/whats-new-in-ai-experiments-0-2-0-20-jan-2026/#:~:text=mehrazmorshed">AI Experiments 0.2.0</a>
-- 2023 → <a href="https://buddypress.org/2023/12/buddypress-12-0-0-nonno/#:~:text=mehrazmorshed">BuddyPress 12.0.0 “Nonno”</a>
+- <a href="https://bbpress.org/blog/2026/10/bbpress-2-6-20-is-out/#:~:text=mehrazmorshed">bbPress 2.6.20</a>
+- <a href="https://github.com/GlotPress/GlotPress/releases/tag/4.1.0/#:~:text=@mehrazmorshed">GlotPress 4.1.0</a>
+- <a href="https://make.wordpress.org/core/2026/04/22/whats-new-in-gutenberg-23-0-22-april/#contributors#:~:text=mehrazmorshed">Gutenberg 23.0</a>
+- <a href="https://x.com/heyamberhinds/status/2029297858361393499/">Accessibility Checker 1.38.0</a>
+- <a href="https://make.wordpress.org/ai/2026/01/21/whats-new-in-ai-experiments-0-2-0-20-jan-2026/#:~:text=mehrazmorshed">AI Experiments 0.2.0</a>
+- <a href="https://buddypress.org/2023/12/buddypress-12-0-0-nonno/#:~:text=mehrazmorshed">BuddyPress 12.0.0 “Nonno”</a>
 
 ---
 
