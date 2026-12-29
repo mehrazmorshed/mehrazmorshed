@@ -21,8 +21,6 @@
 
 ## Education
 - 🎓 2024 : Master of Science (M.Sc.) in Computer Science from Jahangirnagar University
-- 🎓 2022 : Graduate Student, Natural Science and Technology at Shimane University (Japan)
-- 🎓 2020 : Master in Japanese Studies (MJS) from University of Dhaka
 - 🎓 2016 : Bachelor of Science (B.Sc.) in CSE from Patuakhali Science and Technology University
 - 🎓 2012 : Higher Secondary Certificate (HSC), Science Group from Dhaka Residential Model College
 - 🎓 2010 : Secondary School Certificate (SSC), Science Group from Al-Hera Academy School and College
