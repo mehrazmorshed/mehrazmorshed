@@ -37,6 +37,7 @@
 - MM Title Manager (9000+ Active Installs) >> https://wordpress.org/plugins/hide-titles/
 - Turn Off Comments (700+ Active Installs) >> https://wordpress.org/plugins/turn-off-comments/
 - Tap To Top (100+ Active Installs) >> https://wordpress.org/plugins/tap-to-top/
+- Hide Admin Navbar
 
 ### WordPress Themes:
 - BlogBD (100+ Active Installs) >> https://wordpress.org/themes/blogbd/
