@@ -38,7 +38,7 @@
 - Turn Off Comments (700+ Active Installs) >> https://wordpress.org/plugins/turn-off-comments/
 - Tap To Top (100+ Active Installs) >> https://wordpress.org/plugins/tap-to-top/
 - Hide Admin Navbar (80+ Active Installs) >> https://wordpress.org/plugins/hide-admin-navbar/
-- About Post Author
+- About Post Author (30+ Active Installs)
 
 ### WordPress Themes:
 - BlogBD (100+ Active Installs) >> https://wordpress.org/themes/blogbd/
